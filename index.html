@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Portfolio</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">Hugo Lesage</div>
+    <div class="burger" id="burger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li class="close-menu" id="close-menu">&times;</li>
+      <li><a href="#home">Accueil</a></li>
+      <li><a href="#projects" class="projects-link">Projets</a></li>
+      <li><a href="#about">Compétences</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="about.html" class="hero-bouton">Qui suis-je ?</a></li>
+    </ul>
+    <div class="selecteur-langue fr" id="lang-switch">
+      <img src="Photos/drapeau-fr.png" alt="Français" class="drapeau-fr">
+      <img src="Photos/drapeau-en.png" alt="Anglais" class="drapeau-en">
+      <select id="lang-select">
+        <option value="fr" selected>Français C2</option>
+        <option value="en">Anglais B2</option>
+      </select>
+    </div>
+  </nav>
+
+  <div class="bg"></div>
+  <div class="bg2"></div>
+  <div class="bg3"></div>
+
+  <section id="home" class="hero-section">
+    <div class="hero-content">
+      <div class="photo-propre">
+        <img src="Photos/moi.png" alt="Photo de Hugo Lesage">
+      </div>
+      <div class="intro">
+        <h1>Salut, je suis <span>Hugo Lesage</span></h1>
+        <p>Je transforme vos idées en expériences digitales qui captivent et convertissent ! <p></p>
+<b>Marketing + code = impact concret 🚀</b> <p></p>
+<b>Envie d'en savoir plus à mon sujet ? </b> Hésite pas à cliquer sur le <b>bouton du bas</b></p> 
+       <a href="about.html" class="hero-bouton">Qui suis-je ?</a>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="projects" class="projects-section">
+    <h2>Mes Projets</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Projet 1</h3>
+        <a href="#" class="btn project-btn">Voir le projet</a>
+      </div>
+      <div class="project-card">
+        <h3>Projet 2</h3>
+        <a href="#" class="btn project-btn">Voir le projet</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about-section">
+    <h2>Compétences</h2> 
+  
+    
+    <ul class="skills">
+      <li>HTML/CSS</li>
+      <li>JavaScript</li>
+      <li>React</li>
+      <li>Node.js</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <h2>Contact</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Nom" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Message" required></textarea>
+      <button type="submit" class="btn">Envoyer</button>
+    </form>
+  </section>
+
+  <div id="projectOverlay" class="overlay">
+    <div class="overlay-content">
+      <h2>🚧 Page en construction 🚧</h2>
+      <p>Cette page sera bientôt disponible.</p>
+      <button id="closeOverlay" class="btn">Fermer</button>
+    </div>
+  </div>
+
+  <div id="formOverlay" class="overlay">
+    <div class="overlay-content">
+      <h2>📨 Fonctionnalité en cours de développement</h2>
+      <p>Merci pour votre message, cette section sera bientôt active (promis) !</p>
+      <button id="closeFormOverlay" class="btn">Fermer</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Lesage Hugo. Tous droits réservés.</p>
+  </footer>
+  <script src="JS/burger.js" defer></script>
+  <script src="JS/renovation.js" defer></script>
+</body>
+</html>
